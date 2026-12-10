@@ -42,7 +42,7 @@ const ShareButtons: FunctionComponent<DestructuredProperty> = ({property}): Reac
       <FacebookMessengerShareButton
         url={url}
         title={name}
-        appId={process.env.FACEBOOK_MESSENGER_APP_ID ?? ''}
+        appId={process.env.NEXT_PUBLICFACEBOOK_MESSENGER_APP_ID ?? ''}
       >
         <FacebookMessengerIcon
           size={40}

@@ -57,7 +57,7 @@ const PropertyMap: FunctionComponent<DestructuredProperty> = ({property}): React
       Error geolocating property.
     </h1>
   ) : (
-    <LoadScript googleMapsApiKey={process.env.PUBLIC_GOOGLE_MAPS_JS_API_KEY ?? ''}>
+    <LoadScript googleMapsApiKey={process.env.NEXT_PUBLIC_GOOGLE_MAPS_JS_API_KEY ?? ''}>
       <GoogleMap
         mapContainerStyle={{
           width: '100%',
